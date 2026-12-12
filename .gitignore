@@ -1,0 +1,41 @@
+# ── 构建产物 ──
+build/
+build-*/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+.vs/
+
+# ── 编译中间文件 ──
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.idb
+
+# ── 编译出的插件 ──
+*.vst3
+*.component
+*.dll
+*.exe
+
+# ── Python ──
+__pycache__/
+*.py[cod]
+*.spec
+dist/
+venv/
+.venv/
+
+# ── 系统 / 编辑器 ──
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# ── 本地 JUCE（由使用者自行提供）──
+JUCE/
+JUCE-*/
